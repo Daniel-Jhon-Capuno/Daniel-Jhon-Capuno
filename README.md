@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Daniel Jhon Capuno</h1>
-<h3 align="center">A vermin that owns a keyboard</h3>
+<h3 align="center">"Я бросаю вызов обстоятельствам"</h3>
 
 - I’m currently working on **Quixoria**
 
