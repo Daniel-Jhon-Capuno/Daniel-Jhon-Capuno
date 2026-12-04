@@ -10,7 +10,7 @@
 
 <p align="center">
   <img
-    src="./assets/terminal-green.svg"
+    src="./terminal-green.svg"
     alt="Daniel Jhon Capuno — Retro CRT Terminal Profile"
     width="100%"
   />
