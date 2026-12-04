@@ -1,19 +1,64 @@
-<h1 align="center">Hi, I'm Daniel Jhon Capuno</h1>
-<h3 align="center">"Я бросаю вызов обстоятельствам"</h3>
+<!--
+  ========================================================================
+  DANIEL-OS // RETRO CRT GITHUB PROFILE README
+  ========================================================================
+  Theme Switcher:
+  - Phosphor Green CRT (default): ./assets/terminal-green.svg
+  - Retro Amber/Yellow CRT:       ./assets/terminal-amber.svg
+  ========================================================================
+-->
 
-- I’m currently working on **Quixoria**
-
-- I’m currently learning **BSIT**
-
-- Ask me about **Python and Java**
-
-- How to reach me **d.capuno.554505@umindanao.edu.ph**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/inorganicfebula" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="inorganicfebula" height="30" width="40" /></a>
-<a href="https://instagram.com/yuki.wezz0_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="yuki_wezz0" height="30" width="40" /></a>
+<p align="center">
+  <img
+    src="./assets/terminal-green.svg"
+    alt="Daniel Jhon Capuno — Retro CRT Terminal Profile"
+    width="100%"
+  />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+<!-- Retro Monochrome CRT Action Bar (Strictly Phosphor Green) -->
+<p align="center">
+  <a href="mailto:d.capuno.554505@umindanao.edu.ph">
+    <img src="https://img.shields.io/badge/MAIL-d.capuno.554505@umindanao.edu.ph-071607?style=for-the-badge&labelColor=134d1a&color=071607&logo=gmail&logoColor=33ff33" alt="Email" />
+  </a>
+  <a href="https://twitter.com/inorganicfebula" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/X-@inorganicfebula-071607?style=for-the-badge&labelColor=134d1a&color=071607&logo=x&logoColor=33ff33" alt="X / Twitter" />
+  </a>
+  <a href="https://instagram.com/yuki.wezz0_" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/IG-@yuki.wezz0__-071607?style=for-the-badge&labelColor=134d1a&color=071607&logo=instagram&logoColor=33ff33" alt="Instagram" />
+  </a>
+  <a href="https://github.com/Daniel-Jhon-Capuno?tab=repositories" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/REPOS-45_PUBLIC-071607?style=for-the-badge&labelColor=134d1a&color=071607&logo=github&logoColor=33ff33" alt="GitHub Repositories" />
+  </a>
+</p>
+
+<!--
+  Amber/Yellow CRT Action Bar (uncomment these & comment out the green bar above if using terminal-amber.svg):
+<p align="center">
+  <a href="mailto:d.capuno.554505@umindanao.edu.ph">
+    <img src="https://img.shields.io/badge/MAIL-d.capuno.554505@umindanao.edu.ph-150e03?style=for-the-badge&labelColor=6b4a07&color=150e03&logo=gmail&logoColor=ffb000" alt="Email" />
+  </a>
+  <a href="https://twitter.com/inorganicfebula" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/X-@inorganicfebula-150e03?style=for-the-badge&labelColor=6b4a07&color=150e03&logo=x&logoColor=ffb000" alt="X / Twitter" />
+  </a>
+  <a href="https://instagram.com/yuki.wezz0_" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/IG-@yuki.wezz0__-150e03?style=for-the-badge&labelColor=6b4a07&color=150e03&logo=instagram&logoColor=ffb000" alt="Instagram" />
+  </a>
+  <a href="https://github.com/Daniel-Jhon-Capuno?tab=repositories" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/REPOS-45_PUBLIC-150e03?style=for-the-badge&labelColor=6b4a07&color=150e03&logo=github&logoColor=ffb000" alt="GitHub Repositories" />
+  </a>
+</p>
+-->
+
+<details>
+<summary><code>$ ls -la ./projects/  (click to expand)</code></summary>
+
+```text
+drwxr-xr-x  daniel  BSIT   Quixoria/                        -> Current main project (Flutter & Laravel)
+drwxr-xr-x  daniel  BSIT   Quixoria_Library_Membership_Sys/ -> Laravel / Blade membership system
+drwxr-xr-x  daniel  BSIT   Archivia-SHS-Registration-System -> Python SHS registration system
+drwxr-xr-x  daniel  BSIT   Yasnaya-version-1/               -> C# desktop / game build
+drwxr-xr-x  daniel  BSIT   FixItFelix.winforms/             -> C# WinForms project
+```
+
+</details>
