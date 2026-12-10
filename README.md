@@ -10,7 +10,7 @@
 
 <p align="center">
   <img
-            src="https://raw.githubusercontent.com/Daniel-Jhon-Capuno/Daniel-Jhon-Capuno/main/terminal-green.svg?v=3"
+            src="https://raw.githubusercontent.com/Daniel-Jhon-Capuno/Daniel-Jhon-Capuno/main/terminal-green.svg?v=4"
     alt="Daniel Jhon Capuno — Retro CRT Dual-Screen Terminal Profile"
     width="100%"
   />
